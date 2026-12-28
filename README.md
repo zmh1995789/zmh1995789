@@ -1,3 +1,5 @@
+> **Status notice — 2026-12-28:** The EDGAR insider-cluster signal line and the linked insider-cluster sample dataset are **suspended pending verification** and are not currently offered or serviced. The references below are kept for the record only.
+
 # AgentMarts — US Stock Levels, Probabilities & a Public Scorecard
 
 We publish a twice-daily US stock brief built on one idea: **levels are a commodity, calibration is the asset.** Every call we make is graded in public.
